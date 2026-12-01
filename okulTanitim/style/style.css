@@ -1,0 +1,15 @@
+#okul{
+    border: 2px solid black;
+    width: 80%;
+    height: 500px;
+    margin: 10px auto;
+    padding: 5px;
+}
+
+header{
+    background-color: darkblue;
+    padding: 20px;
+    margin:0;
+    color: white;
+    border-radius: 10px;
+}
