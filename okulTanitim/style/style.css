@@ -5,6 +5,8 @@
     margin: 10px auto;
     padding: 5px;
     background-color: lightgray;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
 }
 
 header{
@@ -32,3 +34,16 @@ nav>a{
 nav>a:visited{color: white;font-size: 18px;}
 nav>a:hover{color: rgb(255, 0, 200);font-size: 18px;}
 nav>a:active{color: red;font-size: 18px;}
+
+#karsilama{
+    border-radius:10px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width:96%;
+}
+#karsilama>img{
+    width:250px;
+    border-radius: 20px;
+    
+}
