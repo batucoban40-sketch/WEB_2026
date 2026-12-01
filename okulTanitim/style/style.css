@@ -1,7 +1,7 @@
 #okul{
     border: 2px solid black;
     width: 80%;
-    height: 500px;
+    height: 1950px;
     margin: 10px auto;
     padding: 5px;
     background-color: lightgray;
@@ -43,7 +43,7 @@ nav>a:active{color: red;font-size: 18px;}
     width:96%;
     font-size: 26px;
 }
-#karsilama>h2{
+h2{
     margin-bottom:10px;
         margin-top:0;
     color:blue;}
@@ -51,6 +51,45 @@ nav>a:active{color: red;font-size: 18px;}
     display: flex;
     align-items: center;
     gap: 15px;}
-#karsilama>div>img{
-    width:250px;
+
+#karsilama>img{
+    width:450px;
     border-radius: 20px;}
+
+#alanlar{  border-radius:10px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width:96%;
+    font-size: 26px;}
+#alanlar>div{
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+#alanlar>div>div>img{
+    width:100%;
+    border-radius: 20px;}
+
+
+img:hover{
+    scale: 1.02;
+}
+
+#duyurular{  
+    border-radius:10px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width:96%;
+    font-size: 26px;
+}
+
+#kulup{
+    border-radius:10px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width:96%;
+    font-size: 26px;
+}
