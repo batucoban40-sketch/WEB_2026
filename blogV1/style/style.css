@@ -1,67 +1,124 @@
 #container{
-    width: 90%;
-    height: 1200px;
-    border: 3px solid black;
-    border-radius: 10px;
-    margin: 0 auto;
-}
-
-header{
-    width: 97%;
-    height: 90px;
-    background-color: darkblue;
-    color: white;
-    padding: 10px;
-    border-radius: 10px;
-    margin: 0 auto;
-}
-
-h1{
+    width:90%;
+    border:2px solid lightgray;
+    border-radius:10px;
     margin:0 auto;
 }
 
+header{
+    width:97%;
+    height:90px;
+    margin:10px auto;
+    padding:10px;
+    background-color:#172554;
+    border-radius:10px;
+    color:white;
+}
+h1{
+    margin:0;
+}
 nav{
-    width: 80%;
-
+    width:80%;
 }
-
 nav ul{
-    list-style-type: none;
-    display: flex;
-    gap: 10px;
+    list-style-type:none;
+    display:flex;
+    gap:10px;
+    padding:0;
 }
-
 nav ul li{
-    background-color:rgb(101, 101, 180);
-    padding : 10px;
+    background-color:rgb(70, 90, 146);
+    padding:10px;
     flex:1;
     text-align: center;
     border-radius: 5px;
-}
+  }
+  nav ul li:first-child{
+        background-color:rgb(223, 199, 154);
+  }
 
-nav ul li:hover{
-    background-color: orange;
-}
+ nav ul li:hover{
+    background-color:orange;
+ } 
 nav ul li a{
     text-decoration: none;
-    color: white;
+    color:white;
     display:block;
-
 }
+
+
 
 #tanitim{
-    width: 97%;
-    height: 90px;
-    background-color: rgb(252, 172, 0);
-    color: white;
-    padding: 10px;
-    border-radius: 10px;
-    margin: 0 auto;
+    width:97%;
+    height:90px;
+    margin:10px auto;
+    padding:10px;
+    background-color:#bbe5f5;
+    border-radius:10px;
+    color:rgb(0, 0, 0);
 }
 
-img{
-    width: 35%;
-    height:35%;
-    border-radius:30px;
-    padding:25px;
+#calismalar{
+    width:97%;
+    height:300px;
+    margin:10px auto;
+    padding:10px;
+    background-color:#bbe5f5;
+    border-radius:10px;
+    color:rgb(0, 0, 0);
+
 }
+
+.kart{
+float:left;
+border: 1px solid black;
+border-radius: 10px;
+background-color: white;
+width:21%;
+margin:5px 1%;
+padding:15px;
+text-align: center;
+}
+
+.kart img{
+    width:200px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.kart img:hover{
+    scale:1.009;
+    box-shadow:#172554;
+}
+
+.etiket{
+    background-color: tomato;
+    color:white;
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px dotted black;
+    align-content: center;
+    border-radius: 5px;
+}
+
+.static{
+      position:static;
+}
+
+.relative{
+      position:relative;
+
+}
+.absolute{
+    position:absolute;
+    top:10px;
+    right:10px;
+}
+#whatsapp{
+    position:fixed;
+    bottom:10px;
+    right:10px;
+}
+#whatsapp img{width: 50px;}
