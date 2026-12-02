@@ -1,6 +1,6 @@
 #container{
     width: 90%;
-    height: 800px;
+    height: 2000px;
     border: 3px solid black;
     border-radius: 10px;
     margin: 0 auto;
@@ -57,4 +57,10 @@ nav ul li a{
     padding: 10px;
     border-radius: 10px;
     margin: 0 auto;
+}
+
+img{
+    width: 35%;
+    height:20%;
+    border-radius:20px;
 }
