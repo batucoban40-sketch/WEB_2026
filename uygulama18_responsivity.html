@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <style>
+    body {  background-color: #a8dadc; color:white; }
+    @media screen and (min-width: 400px) 
+          {
+    body{ background-color: #e76f51; }
+          }  
+    @media screen and (min-width: 600px) 
+          {
+        body{ background-color: #457b9d; }
+          } 
+    @media screen and (min-width: 1000px) 
+          {
+    body{ background-color: #e9c46a; }
+          }
+          @media screen and (min-device-width:215px)  
+        {
+        #kucukReklam{display: inline;}
+        #buyukReklam{display:none;}
+        }
+        @media screen and (min-device-width:750px)
+        {   
+        #buyukReklam{display:inline;}
+        #kucukReklam{display: none;}   
+         }
+   </style>
+</head>
+<body>
+    <div class="reklamAlani">
+        <img src="reklam1.jpg" id="kucukReklam">
+        <img src="reklam2.jpg" id="buyukReklam">
+    </div>
+</body>
+</html>
