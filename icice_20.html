@@ -13,33 +13,33 @@
     border: 5px solid #141414; 
     box-sizing: border-box;
 
-@media screen and (min-width:1000px)  
+@media screen and (min-width:750px)  
  {
-  .kutu1{display: inline;}
+  .kutu1{display: none;}
+  .kutu2{display:block;}
+  .kutu3{display: block;}
+  .kutu4{display:block;}
+ }
+@media screen and (min-width:450px)
+ {   
   .kutu2{display:none;}
+  .kutu1{display: block;}  
+  .kutu3{display: block;}
+  .kutu4{display:block;} 
+ }
+ @media screen and (min-width:215px)  
+ {
   .kutu3{display: none;}
+  .kutu4{display:block;}
+  .kutu1{display: block;}
+  .kutu2{display:block;}
+ }
+@media screen and (min-width:100px)
+ {   
   .kutu4{display:none;}
- }
-@media screen and (min-width:800px)
- {   
-  .kutu2{display:inline;}
-  .kutu1{display: none;}  
-  .kutu3{display: none;}
-  .kutu4{display:none;} 
- }
- @media screen and (min-width:600px)  
- {
-  .kutu3{display: inline;}
-  .kutu4{display:none ;}
-  .kutu1{display: none;}
-  .kutu2{display:none;}
- }
-@media screen and (min-width:400px)
- {   
-  .kutu4{display:inline;}
-  .kutu3{display: none;}  
-  .kutu1{display: none;}
-  .kutu2{display:none;} 
+  .kutu3{display: block;}  
+  .kutu1{display: block;}
+  .kutu2{display:block;} 
  }
 
   }
