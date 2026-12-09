@@ -3,7 +3,29 @@
 <head>
 <style>
 
-
+@media screen and (min-width:215px)  
+ {
+.kutu1{display: inline;}
+.kutu2{display:none;}
+ }
+@media screen and (min-width:425px)
+ {   
+.kutu2{display:inline;}
+.kutu1{display: none;}   
+ }
+@media screen and (min-width:510px)  
+ {
+.kutu3{display: inline;}
+.kutu4{display:none;}
+ }
+@media screen and (min-width:750px)
+ {   
+.kutu4{display:inline;}
+.kutu3{display: none;}   
+ }
+  body{
+    background-color: #dfdcb8;
+  }
   div {
     display: flex;
     justify-content: center;
@@ -38,7 +60,7 @@
 </style>
 </head>
 <body>
-
+<center>
   <div class="kutu1">
   <div class="kutu2">
   <div class="kutu3">
@@ -46,6 +68,6 @@
   </div>
   </div>
   </div>
-
+</center>
 </body>
 </html>
