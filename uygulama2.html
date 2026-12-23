@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html >
+<head>
+   <script>
+    function darkMode(){
+        document.getElementsByTagName("body")[0].style.color="white";
+        document.getElementsByTagName("body")[0].style.backgroundColor="black";
+        document.getElementById("yazi").innerText="Dark Mode Aktif";
+    }
+    function lightMode(){
+        document.getElementsByTagName("body")[0].style.color="black";
+        document.getElementsByTagName("body")[0].style.backgroundColor="white";
+        document.getElementById("yazi").innerText="Light Mode Aktif";
+    }
+   </script>
+</head>
+<body>
+    KARABUK MESLEKİ VE TEKNİK ANADOLU LİSESİ
+    <button type="button" onclick="darkMode()">Dark Mode</button>
+    <button type="button" onclick="lightMode()">Light Mode</button>
+    <span id="yazi"></span>
+</body>
+</html>
