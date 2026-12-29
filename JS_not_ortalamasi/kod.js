@@ -1,1 +1,1 @@
-alert("Merhaba")
+//alert("Merhaba")
