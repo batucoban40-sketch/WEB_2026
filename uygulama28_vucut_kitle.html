@@ -36,8 +36,8 @@
 
     <script>
         function hesapla() {
-            var boy = document.getElementById("boy").value;
-            var kilo = document.getElementById("kilo").value;
+            let boy = document.getElementById("boy").value;
+            let kilo = document.getElementById("kilo").value;
 
             if (boy == "" || kilo == "" || boy <= 0 || kilo <= 0) {
                 document.getElementById("sonuc").innerHTML =
@@ -47,7 +47,7 @@
 
             boy = boy / 100;
 
-            var vki = kilo / (boy * boy);
+            let vki = kilo / (boy * boy);
 
             document.getElementById("sonuc").innerHTML =
                 "Vücut Kitle İndeksiniz: " + vki;
