@@ -1,0 +1,16 @@
+.kart{width:400px;
+    border:2px solid darkblue;
+    border-radius:10px;
+    background-color: blanchedalmond;
+    display: block;
+    margin:auto;
+    text-align: center;
+}
+.basarili{background-color: aquamarine;}
+.basarisiz{background-color: rgb(173, 40, 47);}
+
+.kart *{
+    width:80%;
+    margin:10px auto;
+    text-align: left;
+}
