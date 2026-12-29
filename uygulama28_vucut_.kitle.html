@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            margin: 30px;
+        }
+
+        input {
+            margin: 5px 0 12px;
+            padding: 5px;
+        }
+
+        button {
+            padding: 6px 12px;
+        }
+
+        #sonuc {
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Vücut Kitle İndeksi Hesaplama</h2>
+
+    <label>Boy (cm):</label><br>
+    <input type="number" id="boy"><br>
+
+    <label>Kilo (kg):</label><br>
+    <input type="number" id="kilo"><br>
+
+    <button onclick="hesapla()">Hesapla</button>
+
+    <p id="sonuc"></p>
+
+    <script>
+        function hesapla() {
+            var boy = document.getElementById("boy").value;
+            var kilo = document.getElementById("kilo").value;
+
+            if (boy == "" || kilo == "" || boy <= 0 || kilo <= 0) {
+                document.getElementById("sonuc").innerHTML =
+                    "Lütfen boy ve kilo bilgilerini giriniz.";
+                return;
+            }
+
+            boy = boy / 100;
+
+            var vki = kilo / (boy * boy);
+
+            document.getElementById("sonuc").innerHTML =
+                "Vücut Kitle İndeksiniz: " + vki;
+        }
+    </script>
+
+</body>
+</html>
