@@ -66,10 +66,14 @@ body{
     
 }
 #fis{
-    width: 600px;
-    height: 400px;
+    width: 500px;
+    height: 300px;
     border:1px solid white;
     border-radius: 10px;
-    float: left;
+    margin:20px auto;
     background-color: white;
+}
+#buton{
+    width: 480px;
+    background-color: red;
 }
