@@ -1,4 +1,19 @@
-.kart{}
+.kart{
+    width: 300px;
+    height: 300px;
+    margin:auto;
+    background-color: burlywood;
+    border-radius: 10px;
+    text-align:center;
+}
 #baslik{}
-#buton1{}
+#buton1{
+    border-radius:50%;
+    border:1px solid gray;
+    font-size: 30px;
+    width:100px;
+    height:100px;
+
+
+}
 #buton2{}
