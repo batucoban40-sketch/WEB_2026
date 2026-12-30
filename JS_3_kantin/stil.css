@@ -1,5 +1,5 @@
 body{
-    background-color: ;
+    background:linear-gradient(to right,rgb(248 , 236,125),#f7c900)
 }
 .kart{
     display:grid;
@@ -7,55 +7,62 @@ body{
 #tost{
     width: 120px;
     height:120px;
-    border:1px solid rgb(0, 0, 0);
+    border:1px solid white;
     border-radius:10px;
     text-align: center;
+    background-color: white;
     
 }
 #ayran{
     width: 120px;
     height:120px;
-    border:1px solid rgb(0, 0, 0);
+    border:1px solid white;
     border-radius:10px;
     text-align: center;
+    background-color: white;
     
 }
 #meyve{
     width: 120px;
     height:120px;
-    border:1px solid rgb(0, 0, 0);
+    border:1px solid white;
     border-radius:10px;
     text-align: center;
+    background-color: white;
     
 }
 #simit{
     width: 120px;
     height:120px;
-    border:1px solid rgb(0, 0, 0);
+    border:1px solid white;
     border-radius:10px;
     text-align: center;
+    background-color: white;
     
 }
 #elma{
     width: 120px;
     height:120px;
-    border:1px solid rgb(0, 0, 0);
+    border:1px solid white;
     border-radius:10px;
     text-align: center;
+    background-color: white;
     
 }
 #kek{
     width: 120px;
     height:120px;
-    border:1px solid rgb(0, 0, 0);
+    border:1px solid white;
     border-radius:10px;
     text-align: center;
+    background-color: white;
     
 }
 #fis{
     width: 500px;
     height: 300px;
-    border:1px solid rgb(0, 0, 0);
+    border:1px solid white;
     border-radius: 10px;
     float: left;
+    background-color: white;
 }
