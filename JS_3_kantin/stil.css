@@ -12,8 +12,8 @@ body{
     margin:auto;
 }
 #tost{
-    width: 120px;
-    height:120px;
+    width: 160px;
+    height:160px;
     border:1px solid white;
     border-radius:10px;
     text-align: center;
@@ -21,8 +21,8 @@ body{
     
 }
 #ayran{
-    width: 120px;
-    height:120px;
+    width: 160px;
+    height:160px;
     border:1px solid white;
     border-radius:10px;
     text-align: center;
@@ -30,8 +30,8 @@ body{
     
 }
 #meyve{
-    width: 120px;
-    height:120px;
+    width: 160px;
+    height:160px;
     border:1px solid white;
     border-radius:10px;
     text-align: center;
@@ -39,8 +39,8 @@ body{
     
 }
 #simit{
-    width: 120px;
-    height:120px;
+    width: 160px;
+    height:160px;
     border:1px solid white;
     border-radius:10px;
     text-align: center;
@@ -48,8 +48,8 @@ body{
     
 }
 #elma{
-    width: 120px;
-    height:120px;
+    width: 160px;
+    height:160px;
     border:1px solid white;
     border-radius:10px;
     text-align: center;
@@ -57,8 +57,8 @@ body{
     
 }
 #kek{
-    width: 120px;
-    height:120px;
+    width: 160px;
+    height:160px;
     border:1px solid white;
     border-radius:10px;
     text-align: center;
@@ -66,8 +66,8 @@ body{
     
 }
 #fis{
-    width: 500px;
-    height: 300px;
+    width: 600px;
+    height: 400px;
     border:1px solid white;
     border-radius: 10px;
     float: left;
