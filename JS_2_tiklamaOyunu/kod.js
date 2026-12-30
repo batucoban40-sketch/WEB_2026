@@ -6,8 +6,9 @@ function artir(){
     ekrandagoster();
 }
 function sifirla(){
+    say=0;
     ekrandagoster();
 }
 function ekrandagoster(){
-    document.getElementById("buton1").textContent;
+    document.getElementById("buton1").textContent=say;
 }
