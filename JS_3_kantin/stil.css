@@ -1,4 +1,54 @@
 #tost{
-    width: 60px;
-    height:60px;
+    width: 120px;
+    height:120px;
+    border:1px solid rgb(0, 0, 0);
+    border-radius:10px;
+    text-align: center;
+    
+}
+#ayran{
+    width: 120px;
+    height:120px;
+    border:1px solid rgb(0, 0, 0);
+    border-radius:10px;
+    text-align: center;
+    
+}
+#meyve{
+    width: 120px;
+    height:120px;
+    border:1px solid rgb(0, 0, 0);
+    border-radius:10px;
+    text-align: center;
+    
+}
+#simit{
+    width: 120px;
+    height:120px;
+    border:1px solid rgb(0, 0, 0);
+    border-radius:10px;
+    text-align: center;
+    
+}
+#elma{
+    width: 120px;
+    height:120px;
+    border:1px solid rgb(0, 0, 0);
+    border-radius:10px;
+    text-align: center;
+    
+}
+#kek{
+    width: 120px;
+    height:120px;
+    border:1px solid rgb(0, 0, 0);
+    border-radius:10px;
+    text-align: center;
+    
+}
+#fis{
+    width: 400px;
+    height: 400px;
+    border:1px solid rgb(0, 0, 0);
+    border-radius: 10px;
 }
